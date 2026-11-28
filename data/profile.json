@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T17:36:50+00:00",
+  "generated_at": "2026-11-28T16:20:37+00:00",
   "login": "huanyu-a",
   "name": "拉着猫咪逛公园",
   "bio": "",
@@ -13,19 +13,19 @@
   "stats": {
     "own_repos": 14,
     "total_stars": 32,
-    "latest_push": "2026-11-27T09:56:02Z"
+    "latest_push": "2026-11-28T15:56:00Z"
   },
   "languages": {
+    "JavaScript": 4680767,
+    "PowerShell": 454725,
+    "Python": 1203759,
     "TypeScript": 4737430,
     "Vue": 1400429,
-    "JavaScript": 4356964,
-    "Python": 1203759,
     "CSS": 1142576,
     "Shell": 22727,
     "Dockerfile": 7291,
     "Batchfile": 2477,
     "HTML": 2193168,
-    "PowerShell": 452592,
     "PHP": 1635231,
     "Smarty": 20365,
     "Go Template": 10875,
@@ -301,8 +301,8 @@
       "homepage": "https://www.bx9y.com.cn/open-source/",
       "language": "JavaScript",
       "languages": {
-        "JavaScript": 1065118,
-        "PowerShell": 452592,
+        "JavaScript": 1388921,
+        "PowerShell": 454725,
         "Python": 3832
       },
       "stars": 0,
@@ -327,7 +327,7 @@
       "fork": false,
       "archived": false,
       "created_at": "2026-11-24T16:08:35Z",
-      "pushed_at": "2026-11-27T08:45:47Z"
+      "pushed_at": "2026-11-28T15:56:00Z"
     },
     {
       "name": "awesome-dsh-plugin",
