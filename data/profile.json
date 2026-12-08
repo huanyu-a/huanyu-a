@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T16:30:21+00:00",
+  "generated_at": "2026-12-08T19:42:00+00:00",
   "login": "huanyu-a",
   "name": "拉着猫咪逛公园",
   "bio": "",
@@ -13,19 +13,19 @@
   "stats": {
     "own_repos": 14,
     "total_stars": 32,
-    "latest_push": "2026-12-05T12:15:00Z"
+    "latest_push": "2026-12-08T05:29:53Z"
   },
   "languages": {
-    "JavaScript": 4757641,
-    "PowerShell": 466524,
-    "Python": 1203759,
     "TypeScript": 4737430,
-    "Vue": 1400429,
+    "Vue": 1414299,
+    "JavaScript": 4757641,
+    "Python": 1203759,
     "CSS": 1142576,
     "Shell": 22727,
     "Dockerfile": 7291,
     "Batchfile": 2477,
     "HTML": 2193168,
+    "PowerShell": 466524,
     "PHP": 1635231,
     "Smarty": 20365,
     "Go Template": 10875,
@@ -71,7 +71,7 @@
       "language": "TypeScript",
       "languages": {
         "TypeScript": 1824378,
-        "Vue": 1357450,
+        "Vue": 1371320,
         "JavaScript": 1241479,
         "Python": 731205,
         "CSS": 397756,
@@ -105,7 +105,7 @@
       "fork": false,
       "archived": false,
       "created_at": "2026-09-17T10:40:45Z",
-      "pushed_at": "2026-11-27T09:56:02Z"
+      "pushed_at": "2026-12-08T05:29:53Z"
     },
     {
       "name": "panseek",
