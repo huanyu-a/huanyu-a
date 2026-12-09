@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T19:42:00+00:00",
+  "generated_at": "2026-12-09T22:42:13+00:00",
   "login": "huanyu-a",
   "name": "拉着猫咪逛公园",
   "bio": "",
@@ -13,14 +13,14 @@
   "stats": {
     "own_repos": 14,
     "total_stars": 32,
-    "latest_push": "2026-12-08T05:29:53Z"
+    "latest_push": "2026-12-09T10:00:36Z"
   },
   "languages": {
-    "TypeScript": 4737430,
-    "Vue": 1414299,
+    "TypeScript": 4749725,
+    "Vue": 1417988,
     "JavaScript": 4757641,
     "Python": 1203759,
-    "CSS": 1142576,
+    "CSS": 1142976,
     "Shell": 22727,
     "Dockerfile": 7291,
     "Batchfile": 2477,
@@ -70,11 +70,11 @@
       "homepage": "https://hao.bx9y.com.cn/",
       "language": "TypeScript",
       "languages": {
-        "TypeScript": 1824378,
-        "Vue": 1371320,
+        "TypeScript": 1836673,
+        "Vue": 1375009,
         "JavaScript": 1241479,
         "Python": 731205,
-        "CSS": 397756,
+        "CSS": 398156,
         "Shell": 16824,
         "Dockerfile": 3119,
         "Batchfile": 2225,
@@ -105,7 +105,7 @@
       "fork": false,
       "archived": false,
       "created_at": "2026-09-17T10:40:45Z",
-      "pushed_at": "2026-12-08T05:29:53Z"
+      "pushed_at": "2026-12-09T10:00:36Z"
     },
     {
       "name": "panseek",
