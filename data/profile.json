@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:05:37+00:00",
+  "generated_at": "2026-12-16T18:15:17+00:00",
   "login": "huanyu-a",
   "name": "拉着猫咪逛公园",
   "bio": "",
@@ -13,19 +13,19 @@
   "stats": {
     "own_repos": 14,
     "total_stars": 32,
-    "latest_push": "2026-12-14T10:02:34Z"
+    "latest_push": "2026-12-16T14:00:29Z"
   },
   "languages": {
-    "TypeScript": 4752581,
-    "Vue": 1418382,
-    "JavaScript": 4777720,
+    "JavaScript": 4784821,
+    "PowerShell": 468647,
     "Python": 1203759,
-    "CSS": 1142976,
+    "TypeScript": 4906152,
+    "CSS": 1147376,
+    "Vue": 1421009,
     "Shell": 22727,
     "Dockerfile": 7291,
     "Batchfile": 2477,
     "HTML": 2193168,
-    "PowerShell": 468647,
     "PHP": 1635231,
     "Smarty": 20365,
     "Go Template": 10875,
@@ -70,9 +70,9 @@
       "homepage": "https://hao.bx9y.com.cn/",
       "language": "TypeScript",
       "languages": {
-        "TypeScript": 1839529,
-        "Vue": 1375403,
-        "JavaScript": 1245171,
+        "TypeScript": 1844406,
+        "Vue": 1378030,
+        "JavaScript": 1245298,
         "Python": 731205,
         "CSS": 398156,
         "Shell": 16824,
@@ -105,7 +105,7 @@
       "fork": false,
       "archived": false,
       "created_at": "2026-09-17T10:40:45Z",
-      "pushed_at": "2026-12-14T10:02:34Z"
+      "pushed_at": "2026-12-16T03:58:18Z"
     },
     {
       "name": "panseek",
@@ -301,7 +301,7 @@
       "homepage": "https://www.bx9y.com.cn/open-source/",
       "language": "JavaScript",
       "languages": {
-        "JavaScript": 1482182,
+        "JavaScript": 1488339,
         "PowerShell": 468647,
         "Python": 3832
       },
@@ -327,7 +327,28 @@
       "fork": false,
       "archived": false,
       "created_at": "2026-11-24T16:08:35Z",
-      "pushed_at": "2026-12-13T16:23:25Z"
+      "pushed_at": "2026-12-16T14:00:29Z"
+    },
+    {
+      "name": "dsh-ssh-hub",
+      "description": "Server fleet operations hub for DeepSeek Harness: SSH transport (inherited from @linxin666/dsh-ssh) plus inspection, metrics/alerting, deployment orchestration, cross-host log search, credential hardening and audit trail.",
+      "html_url": "https://github.com/huanyu-a/dsh-ssh-hub",
+      "homepage": "",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 1035565,
+        "JavaScript": 114391,
+        "CSS": 46330
+      },
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "dsh-plugin"
+      ],
+      "fork": false,
+      "archived": false,
+      "created_at": "2026-11-17T04:06:06Z",
+      "pushed_at": "2026-12-16T08:29:53Z"
     },
     {
       "name": "awesome-dsh-plugin",
@@ -388,27 +409,6 @@
       "archived": false,
       "created_at": "2026-11-18T10:36:21Z",
       "pushed_at": "2026-11-18T02:49:13Z"
-    },
-    {
-      "name": "dsh-ssh-hub",
-      "description": "Server fleet operations hub for DeepSeek Harness: SSH transport (inherited from @linxin666/dsh-ssh) plus inspection, metrics/alerting, deployment orchestration, cross-host log search, credential hardening and audit trail.",
-      "html_url": "https://github.com/huanyu-a/dsh-ssh-hub",
-      "homepage": "",
-      "language": "TypeScript",
-      "languages": {
-        "TypeScript": 886871,
-        "JavaScript": 113574,
-        "CSS": 41930
-      },
-      "stars": 0,
-      "forks": 0,
-      "topics": [
-        "dsh-plugin"
-      ],
-      "fork": false,
-      "archived": false,
-      "created_at": "2026-11-17T04:06:06Z",
-      "pushed_at": "2026-11-17T06:23:18Z"
     },
     {
       "name": "dsh-session-superagent",
