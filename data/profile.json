@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T17:05:54+00:00",
+  "generated_at": "2026-12-22T15:14:46+00:00",
   "login": "huanyu-a",
   "name": "拉着猫咪逛公园",
   "bio": "",
@@ -11,21 +11,21 @@
   "following": 1,
   "public_repos": 46,
   "stats": {
-    "own_repos": 15,
+    "own_repos": 14,
     "total_stars": 32,
-    "latest_push": "2026-12-21T14:13:26Z"
+    "latest_push": "2026-12-22T05:11:15Z"
   },
   "languages": {
-    "TypeScript": 4911278,
-    "Vue": 1434613,
+    "TypeScript": 4936357,
+    "Vue": 1439899,
     "JavaScript": 4784821,
-    "Python": 1316539,
+    "Python": 1287199,
     "CSS": 1147376,
     "Shell": 22727,
     "Dockerfile": 7291,
     "Batchfile": 2477,
-    "HTML": 2220518,
-    "PowerShell": 469279,
+    "HTML": 2193168,
+    "PowerShell": 468647,
     "PHP": 1635231,
     "Smarty": 20365,
     "Go Template": 10875,
@@ -70,10 +70,10 @@
       "homepage": "https://hao.bx9y.com.cn/",
       "language": "TypeScript",
       "languages": {
-        "TypeScript": 1849532,
-        "Vue": 1391634,
+        "TypeScript": 1874611,
+        "Vue": 1396920,
         "JavaScript": 1245298,
-        "Python": 739973,
+        "Python": 814645,
         "CSS": 398156,
         "Shell": 16824,
         "Dockerfile": 3119,
@@ -105,7 +105,7 @@
       "fork": false,
       "archived": false,
       "created_at": "2026-09-17T10:40:45Z",
-      "pushed_at": "2026-12-21T14:13:26Z"
+      "pushed_at": "2026-12-22T05:11:15Z"
     },
     {
       "name": "panseek",
@@ -295,23 +295,19 @@
       "pushed_at": "2026-07-28T08:15:02Z"
     },
     {
-      "name": "xhx-panel",
-      "description": "商汤小浣熊多账号管理面板：账号切换 / 每日签到 / 21 天打卡 / 邀请中心 / 抽奖（本地 Web，脱敏开源版）",
-      "html_url": "https://github.com/huanyu-a/xhx-panel",
-      "homepage": "",
-      "language": "Python",
-      "languages": {
-        "Python": 104012,
-        "HTML": 27350,
-        "PowerShell": 632
-      },
+      "name": "dsh-purge",
+      "description": "dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。",
+      "html_url": "https://github.com/huanyu-a/dsh-purge",
+      "homepage": "https://github.com/kingcharleslzy-ai/dsh-purge/releases",
+      "language": "",
+      "languages": {},
       "stars": 0,
       "forks": 0,
       "topics": [],
-      "fork": false,
+      "fork": true,
       "archived": false,
-      "created_at": "2026-12-21T13:37:00Z",
-      "pushed_at": "2026-12-21T13:37:06Z"
+      "created_at": "2026-12-22T02:25:17Z",
+      "pushed_at": "2026-12-21T16:19:28Z"
     },
     {
       "name": "dsh-profile-config-sync",
