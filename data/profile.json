@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T15:14:46+00:00",
+  "generated_at": "2026-12-23T15:06:11+00:00",
   "login": "huanyu-a",
   "name": "拉着猫咪逛公园",
   "bio": "",
@@ -13,19 +13,19 @@
   "stats": {
     "own_repos": 14,
     "total_stars": 32,
-    "latest_push": "2026-12-22T05:11:15Z"
+    "latest_push": "2026-12-23T14:50:23Z"
   },
   "languages": {
-    "TypeScript": 4936357,
-    "Vue": 1439899,
-    "JavaScript": 4784821,
+    "JavaScript": 4785089,
+    "PowerShell": 468647,
     "Python": 1287199,
+    "TypeScript": 4981960,
+    "Vue": 1469210,
     "CSS": 1147376,
     "Shell": 22727,
     "Dockerfile": 7291,
     "Batchfile": 2477,
     "HTML": 2193168,
-    "PowerShell": 468647,
     "PHP": 1635231,
     "Smarty": 20365,
     "Go Template": 10875,
@@ -70,9 +70,9 @@
       "homepage": "https://hao.bx9y.com.cn/",
       "language": "TypeScript",
       "languages": {
-        "TypeScript": 1874611,
-        "Vue": 1396920,
-        "JavaScript": 1245298,
+        "TypeScript": 1920214,
+        "Vue": 1426231,
+        "JavaScript": 1245566,
         "Python": 814645,
         "CSS": 398156,
         "Shell": 16824,
@@ -105,7 +105,7 @@
       "fork": false,
       "archived": false,
       "created_at": "2026-09-17T10:40:45Z",
-      "pushed_at": "2026-12-22T05:11:15Z"
+      "pushed_at": "2026-12-23T14:12:20Z"
     },
     {
       "name": "panseek",
@@ -295,21 +295,6 @@
       "pushed_at": "2026-07-28T08:15:02Z"
     },
     {
-      "name": "dsh-purge",
-      "description": "dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。",
-      "html_url": "https://github.com/huanyu-a/dsh-purge",
-      "homepage": "https://github.com/kingcharleslzy-ai/dsh-purge/releases",
-      "language": "",
-      "languages": {},
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "fork": true,
-      "archived": false,
-      "created_at": "2026-12-22T02:25:17Z",
-      "pushed_at": "2026-12-21T16:19:28Z"
-    },
-    {
       "name": "dsh-profile-config-sync",
       "description": "DSH 多端配置备份 / 同步 / 还原：12 组内容（profile、提示词、Skills、预设、插件数据、工作区与会话）→ 自有 Git 或 WebDAV，一条命令换机、重装、回滚。退出后执行、覆盖前留底、凭据不入库。Windows + macOS/Linux。Config sync for DeepSeek Harness.",
       "html_url": "https://github.com/huanyu-a/dsh-profile-config-sync",
@@ -342,7 +327,22 @@
       "fork": false,
       "archived": false,
       "created_at": "2026-11-24T16:08:35Z",
-      "pushed_at": "2026-12-16T14:00:29Z"
+      "pushed_at": "2026-12-23T14:50:23Z"
+    },
+    {
+      "name": "dsh-purge",
+      "description": "dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。",
+      "html_url": "https://github.com/huanyu-a/dsh-purge",
+      "homepage": "https://github.com/kingcharleslzy-ai/dsh-purge/releases",
+      "language": "",
+      "languages": {},
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "fork": true,
+      "archived": false,
+      "created_at": "2026-12-22T02:25:17Z",
+      "pushed_at": "2026-12-21T16:19:28Z"
     },
     {
       "name": "dsh-ssh-hub",
