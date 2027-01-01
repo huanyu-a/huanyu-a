@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:38:15+00:00",
+  "generated_at": "2027-01-01T15:58:31+00:00",
   "login": "huanyu-a",
   "name": "拉着猫咪逛公园",
   "bio": "",
@@ -13,15 +13,15 @@
   "stats": {
     "own_repos": 14,
     "total_stars": 32,
-    "latest_push": "2026-12-31T15:30:45Z"
+    "latest_push": "2027-01-01T14:18:04Z"
   },
   "languages": {
-    "JavaScript": 4955089,
-    "PowerShell": 482980,
+    "JavaScript": 5097932,
+    "PowerShell": 516061,
     "Python": 1287199,
-    "TypeScript": 4981960,
-    "Vue": 1469210,
+    "TypeScript": 5019177,
     "CSS": 1147376,
+    "Vue": 1469210,
     "Shell": 22727,
     "Dockerfile": 7291,
     "Batchfile": 2477,
@@ -301,8 +301,8 @@
       "homepage": "https://www.bx9y.com.cn/open-source/",
       "language": "JavaScript",
       "languages": {
-        "JavaScript": 1658339,
-        "PowerShell": 482980,
+        "JavaScript": 1800244,
+        "PowerShell": 516061,
         "Python": 3832
       },
       "stars": 0,
@@ -327,7 +327,28 @@
       "fork": false,
       "archived": false,
       "created_at": "2026-11-24T16:08:35Z",
-      "pushed_at": "2026-12-31T15:30:45Z"
+      "pushed_at": "2027-01-01T14:18:04Z"
+    },
+    {
+      "name": "dsh-ssh-hub",
+      "description": "Server fleet operations hub for DeepSeek Harness: SSH transport (inherited from @linxin666/dsh-ssh) plus inspection, metrics/alerting, deployment orchestration, cross-host log search, credential hardening and audit trail.",
+      "html_url": "https://github.com/huanyu-a/dsh-ssh-hub",
+      "homepage": "",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 1072782,
+        "JavaScript": 115329,
+        "CSS": 46330
+      },
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "dsh-plugin"
+      ],
+      "fork": false,
+      "archived": false,
+      "created_at": "2026-11-17T04:06:06Z",
+      "pushed_at": "2027-01-01T10:41:04Z"
     },
     {
       "name": "dsh-purge",
@@ -343,27 +364,6 @@
       "archived": false,
       "created_at": "2026-12-22T02:25:17Z",
       "pushed_at": "2026-12-21T16:19:28Z"
-    },
-    {
-      "name": "dsh-ssh-hub",
-      "description": "Server fleet operations hub for DeepSeek Harness: SSH transport (inherited from @linxin666/dsh-ssh) plus inspection, metrics/alerting, deployment orchestration, cross-host log search, credential hardening and audit trail.",
-      "html_url": "https://github.com/huanyu-a/dsh-ssh-hub",
-      "homepage": "",
-      "language": "TypeScript",
-      "languages": {
-        "TypeScript": 1035565,
-        "JavaScript": 114391,
-        "CSS": 46330
-      },
-      "stars": 0,
-      "forks": 0,
-      "topics": [
-        "dsh-plugin"
-      ],
-      "fork": false,
-      "archived": false,
-      "created_at": "2026-11-17T04:06:06Z",
-      "pushed_at": "2026-12-16T08:29:53Z"
     },
     {
       "name": "awesome-dsh-plugin",
